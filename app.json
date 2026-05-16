@@ -39,6 +39,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "2c1c4882-c320-4264-a806-74cb8ef23dfd"
+      }
+    },
+    "owner": "dansgotaplan"
   }
 }
